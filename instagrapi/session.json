@@ -1,0 +1,55 @@
+{
+    "uuids": {
+        "phone_id": "4b89ac29-807d-4bf2-bb4e-3bc0851a3858",
+        "uuid": "b5d413c1-ee79-49c1-8c74-22141c7ec57d",
+        "client_session_id": "164ebc23-3b53-42f9-90af-45b327bc65c2",
+        "advertising_id": "7a9471b6-9ad4-4ab7-ad78-cb88f06254cd",
+        "android_device_id": "android-c8a1dc2f170df162",
+        "request_id": "d31b140f-b0d5-4427-bdb9-238211381b0a",
+        "tray_session_id": "1e1c16cb-ef97-4a36-b441-1af820cdceab"
+    },
+    "mid": "agvdogABAAEWxF7x2bsKnuMSN4m7",
+    "ig_u_rur": null,
+    "ig_www_claim": null,
+    "authorization_data": {
+        "ds_user_id": "78694184088",
+        "sessionid": "78694184088%3AQZ2PQeJJAbXrys%3A0%3AAYi0DIHsYrbM2ArACnX0esC7YPwd8oj43WDf_9OuHg"
+    },
+    "cookies": {},
+    "last_login": 1779162544.7262669,
+    "device_settings": {
+        "android_version": 34,
+        "android_release": "14",
+        "dpi": "480dpi",
+        "resolution": "1344x2992",
+        "manufacturer": "Google/google",
+        "device": "husky",
+        "model": "Pixel 8 Pro",
+        "cpu": "husky",
+        "app_version": "428.0.0.47.67",
+        "version_code": "961145276",
+        "bloks_versioning_id": "7189b949425f9bf80ea8bd880cf5a3080b292d9b1c4b38a18d112f7c4b71e7a8"
+    },
+    "user_agent": "Instagram 428.0.0.47.67 Android (34/14; 480dpi; 1344x2992; Google/google; Pixel 8 Pro; husky; husky; en_US; 961145276)",
+    "country": "US",
+    "country_code": 1,
+    "locale": "en_US",
+    "timezone_offset": -14400,
+    "timezone_name": "GMT-04:00",
+    "push_disabled": true,
+    "request_timeout": 1,
+    "public_request_retries_count": 3,
+    "public_request_retries_timeout": 2,
+    "session_retry_total": 3,
+    "session_retry_backoff_factor": 2,
+    "session_retry_statuses": [
+        429,
+        500,
+        502,
+        503,
+        504
+    ],
+    "public_transport": "requests",
+    "public_transport_impersonate": "chrome136",
+    "tls_verify": true
+}
